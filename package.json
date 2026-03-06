@@ -1,0 +1,30 @@
+{
+  "name": "blog-system",
+  "version": "1.0.0",
+  "description": "learn node stack",
+  "keywords": [
+    "node",
+    "express",
+    "mongoose",
+    "morgan",
+    "nodemon"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14"
+  }
+}
